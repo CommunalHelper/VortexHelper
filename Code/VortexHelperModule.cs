@@ -65,6 +65,7 @@ public class VortexHelperModule : EverestModule
         PurpleBooster.Hooks.Hook();
         LavenderBooster.Hooks.Hook();
         BowlPuffer.Hooks.Hook();
+        ChainPuffer.Hooks.Hook();
         PufferBarrierRenderer.Hooks.Hook();
         StaticMoverWithLiftSpeed.Hooks.Hook();
         MiscHooks.Hook();
@@ -82,6 +83,7 @@ public class VortexHelperModule : EverestModule
         PurpleBooster.Hooks.Unhook();
         LavenderBooster.Hooks.Unhook();
         BowlPuffer.Hooks.Unhook();
+        ChainPuffer.Hooks.Unhook();
         PufferBarrierRenderer.Hooks.Unhook();
         StaticMoverWithLiftSpeed.Hooks.Unhook();
         MiscHooks.Unhook();

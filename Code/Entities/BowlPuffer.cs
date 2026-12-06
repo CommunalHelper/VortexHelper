@@ -40,12 +40,12 @@ public class BowlPuffer : Actor
 
     private static ParticleType P_Shatter, P_Crystal;
 
-    private enum States
+    public enum States
     {
         Gone,
         Crystal
     }
-    private States state = States.Crystal;
+    public States state = States.Crystal;
     private Facings facing = Facings.Right;
 
     private readonly bool noRespawn;
@@ -76,7 +76,7 @@ public class BowlPuffer : Actor
     private readonly Wiggler inflateWiggler;
     private Vector2 scale;
 
-    private bool exploded = false;
+    public bool exploded = false;
 
     private readonly Circle pushRadius;
 
@@ -91,7 +91,7 @@ public class BowlPuffer : Actor
 
     private const float ChainExplosionDelay = 0.1f;
     private float chainTimer = ChainExplosionDelay;
-    private bool chainExplode = false;
+    public bool chainExplode = false;
 
     // TODO: Custom sound.
 
@@ -400,6 +400,10 @@ public class BowlPuffer : Actor
                 case TheoCrystal crystal:
                     if (!this.Scene.CollideCheck<Solid>(this.Position, crystal.Center))
                         crystal.ExplodeLaunch(this.Position);
+                    break;
+                
+                case ChainPuffer puffer:
+					puffer.chainExplode = puffer.state != Puffer.States.Gone;
                     break;
 
                 case Puffer puffer:
