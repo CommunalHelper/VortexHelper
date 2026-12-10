@@ -22,6 +22,12 @@ entities.VortexHelper/BowlPuffer.placements.name.no_respawn=Bowl Puffer (No Resp
 entities.VortexHelper/BowlPuffer.attributes.description.noRespawn=If ticked, the pufferfish will not respawn after it explodes until the room is reset.
 entities.VortexHelper/BowlPuffer.attributes.description.explodeTimer=The time, in seconds, before the pufferfish will explode after touching a Puffer Barrier. Set to 0 for an instant explosion.
 
+# Chain Exploding Puffer
+entities.eyebomb.placements.name.right=Chain Exploding Puffer (Right)
+entities.eyebomb.placements.name.left=Chain Exploding Puffer (Left)
+entities.eyebomb.attributes.description.right=The initial direction of the puffer.
+
+
 # Bubble Wrap Block
 entities.VortexHelper/BubbleWrapBlock.placements.name.bubble_wrap_block=Respawning Dash Block
 entities.VortexHelper/BubbleWrapBlock.attributes.description.canDash=Whether the player is able to break this block by dashing into it.
