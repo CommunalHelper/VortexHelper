@@ -23,9 +23,9 @@ entities.VortexHelper/BowlPuffer.attributes.description.noRespawn=If ticked, the
 entities.VortexHelper/BowlPuffer.attributes.description.explodeTimer=The time, in seconds, before the pufferfish will explode after touching a Puffer Barrier. Set to 0 for an instant explosion.
 
 # Chain Exploding Puffer
-entities.eyebomb.placements.name.right=Chain Exploding Puffer (Right)
-entities.eyebomb.placements.name.left=Chain Exploding Puffer (Left)
-entities.eyebomb.attributes.description.right=The initial direction of the puffer.
+entities.VortexHelper/ChainPuffer.placements.name.right=Chain Exploding Puffer (Right)
+entities.VortexHelper/ChainPuffer.placements.name.left=Chain Exploding Puffer (Left)
+entities.VortexHelper/ChainPuffer.attributes.description.right=The initial direction of the puffer.
 
 
 # Bubble Wrap Block
