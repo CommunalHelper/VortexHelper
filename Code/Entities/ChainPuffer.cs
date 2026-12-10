@@ -20,6 +20,7 @@ public class ChainPuffer : Puffer
 
 	public new void Explode()
 	{
+		chainExplode = false;
 		Collider collider = base.Collider;
 		base.Collider = pushRadius;
 		Audio.Play("event:/new_content/game/10_farewell/puffer_splode", Position);
@@ -193,6 +194,7 @@ public class ChainPuffer : Puffer
 			{
 				Explode();
 				GotoGone();
+				
 				break;
 			}
 			if (chainExplode) {
